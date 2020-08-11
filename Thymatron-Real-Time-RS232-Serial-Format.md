@@ -1,3 +1,9 @@
+* [RS232 Port Settings](#rs232-port-settings)
+* [Data Stream](#data-stream)
+* [Auto\-Upload](#auto-upload)
+* [CRC](#crc)
+  * [Java Code to Compute 16\-bit CRC](#java-code-to-compute-16-bit-crc)
+
 ### RS232 Port Settings ###
 
 | Setting       |                 Value                         |
